@@ -1,2 +1,1 @@
-
-![Teams_20+_branco](https://github.com/user-attachments/assets/a0f96a50-8cfe-45f0-912d-fb1d36e78bb5)
+![Teams_20+_branco](https://github.com/user-attachments/assets/682e5b3c-4949-4d52-b8e8-4a99b976aeee)
